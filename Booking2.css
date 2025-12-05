@@ -1,0 +1,111 @@
+.booking-section {
+    padding: 80px 5%;
+    background: #fff8f6;
+}
+
+/* Header */
+.booking-header {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+
+.booking-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #e63946;
+}
+
+/* Info Cards */
+.booking-info {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background: #fff;
+    padding: 20px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: .3s;
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+}
+
+/* Booking Form */
+.booking-container {
+    max-width: 650px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.booking-form h3 {
+    margin-bottom: 20px;
+    color: #e63946;
+}
+
+.booking-form .form-group {
+    margin-bottom: 15px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.full { grid-column: span 2; }
+
+/* FAQ */
+.booking-faq {
+    margin-top: 60px;
+}
+
+.faq h4 {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Assurance Section */
+.booking-assurance {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.assurance-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.assurance-card {
+    width: 230px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: .3s;
+}
+
+.assurance-card:hover {
+    transform: translateY(-6px);
+}
+
+.assurance-card img {
+    width: 80px;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant | Booking</title>
+  <link rel="stylesheet" href="Bookingstyle.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <h1>THR</h1>
+    <div class="menu-toggle" id="menuToggle">
+      <span></span><span></span><span></span>
+    </div>
+    <ul id="navLinks">
+      <li><a href="Index.html">Home</a></li>
+      <li><a href="Index.html#about">About</a></li>
+      <li><a href="Booking.html">Booking</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Booking Section - upgraded -->
+  <main style="margin-top:90px;">
+  <section id="bookingSection" class="booking reveal">
+    <div class="booking-header">
+      <h2>Make a Reservation</h2>
+      <p>Whether you're planning a romantic dinner, a family celebration, or a casual meal with friends, SkyBite is ready to serve you. Reserve a table in advance to enjoy a smooth, stress-free dining experience.</p>
+    </div>
+
+    <div class="booking-info">
+      <div class="info-card">
+        <h3>📅 Opening Hours</h3>
+        <ul>
+          <li>Mon – Fri: <strong>9:00 AM – 10:00 PM</strong></li>
+          <li>Sat: <strong>10:00 AM – 11:00 PM</strong></li>
+          <li>Sun: <strong>12:00 PM – 8:00 PM</strong></li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h3>🍽 Reservation Types</h3>
+        <ul>
+          <li>Dine-in table reservation</li>
+          <li>Birthday & Anniversary bookings</li>
+          <li>Corporate lunch reservations</li>
+          <li>Group seating (up to 20 guests)</li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h3>✔ Policies</h3>
+        <ul>
+          <li>No upfront payment for reservations</li>
+          <li>Grace period: 15 minutes</li>
+          <li>Free cancellation anytime</li>
+          <li>Special requests accepted</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Availability Checker -->
+    <div class="availability-section reveal">
+      <h3>Check Table Availability</h3>
+      <div class="availability-box">
+        <input type="date" id="avail-date">
+        <input type="time" id="avail-time">
+        <button id="checkAvailability">Check</button>
+      </div>
+      <p id="availabilityResult" class="availability-result" aria-live="polite"></p>
+    </div>
+
+    <!-- Booking Form + image -->
+    <div class="formnimg reveal">
+      <form id="bookingForm" class="booking-form">
+        <h3>Book Your Table</h3>
+        <div class="form-group"><label class="sr-only">Name</label><input type="text" id="bname" placeholder="Full Name" required></div>
+        <div class="form-group"><label class="sr-only">Email</label><input type="email" id="bemail" placeholder="Email" required></div>
+        <div class="form-group"><label class="sr-only">Phone</label><input type="tel" id="bphone" placeholder="Phone Number" required></div>
+        <div class="form-group"><label class="sr-only">Date</label><input type="date" id="bdate" required></div>
+        <div class="form-group"><label class="sr-only">Time</label><input type="time" id="btime" required></div>
+        <div class="form-group"><label class="sr-only">Guests</label><select id="bguests" required><option value="">Select Guests</option><option>1–2</option><option>3–4</option><option>5–8</option><option>9–12</option><option>13–20</option></select></div>
+        <div class="form-group full"><label class="sr-only">Requests</label><textarea id="bnotes" rows="3" placeholder="Special requests (birthday, allergies)"></textarea></div>
+        <button type="submit">Confirm Booking</button>
+        <p id="bookingMessage" class="success-message" style="display:none;">🎉 Your reservation has been received!</p>
+      </form>
+
+      <img src="https://i.imgur.com/mD4Rcnw.png" alt="Cartoon chef" />
+    </div>
+
+    <!-- FAQ -->
+    <div class="booking-faq reveal">
+      <h3>Frequently Asked Questions</h3>
+      <div class="faq"><h4>Do I need to pay to secure a reservation?</h4><p>No — all reservations are free. You only pay after dining.</p></div>
+      <div class="faq"><h4>Can I modify or cancel my reservation?</h4><p>Yes, you can modify or cancel anytime without charges.</p></div>
+      <div class="faq"><h4>Do you accept large group bookings?</h4><p>Yes! We can accommodate up to 20 guests. Just specify your group size.</p></div>
+      <div class="faq"><h4>Do you offer decorations for celebrations?</h4><p>Yes, we can prepare a simple birthday/anniversary setup upon request.</p></div>
+    </div>
+
+    <!-- Assurance cards -->
+    <div class="booking-assurance reveal">
+      <h3>Why Book With Us?</h3>
+      <div class="assurance-cards">
+        <div class="assurance-card"><img src="https://i.imgur.com/DU5CqCp.png" alt="fast"><h4>Fast Service</h4><p>Your table & meals are prepared before you arrive.</p></div>
+        <div class="assurance-card"><img src="https://i.imgur.com/DLjQ1Tf.png" alt="fresh"><h4>Fresh Ingredients</h4><p>We use only fresh and locally sourced ingredients.</p></div>
+        <div class="assurance-card"><img src="https://i.imgur.com/5ScGxlo.png" alt="friendly"><h4>Friendly Staff</h4><p>Our team ensures a welcoming experience every time.</p></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Order section remains below -->
+  <section id="orderSection" class="reveal">
+    <h2>Order Food</h2>
+    <form id="orderForm">
+      <select id="meal">
+        <option value="">Select Meal</option>
+        <option>Jollof Rice</option>
+        <option>Shawarma</option>
+        <option>Grilled Chicken</option>
+      </select>
+      <input type="number" id="quantity" placeholder="Quantity" min="1" required>
+      <textarea id="address" placeholder="Delivery Address" rows="3" required></textarea>
+      <button type="submit">Place Order</button>
+    </form>
+    <div id="orderMessage" style="margin-top:12px;display:none;padding:10px;border-radius:8px;background:#fff4e6;color:#7a3b00;"></div>
+  </section>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/2348123456789?text=Hello%20SkyBite!%20I%20want%20to%20book/order" target="_blank" id="whatsapp-book" style="position:fixed;right:18px;bottom:18px;background:#25D366;color:white;padding:12px 14px;border-radius:50px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,0.15);">💬</a>
+
+  <script>
+    // mobile toggle now hooks to existing IDs
+    document.getElementById('menuToggle').addEventListener('click', function(){
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    // scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('active'); });
+    }, { threshold: 0.15 });
+    reveals.forEach(r => obs.observe(r));
+
+    // availability checker (simple demo)
+    document.getElementById('checkAvailability').addEventListener('click', () => {
+      const d = document.getElementById('avail-date').value;
+      const t = document.getElementById('avail-time').value;
+      const res = document.getElementById('availabilityResult');
+      if(!d || !t) { res.textContent = 'Please pick date and time.'; return; }
+      // simple faux-logic: evenings busy
+      const hour = parseInt(t.split(':')[0]);
+      if(hour >= 19) res.textContent = 'Limited availability at that time. Try earlier or call us.';
+      else res.textContent = 'Tables look available — go ahead and book!';
+    });
+
+    // booking form handling
+    document.getElementById('bookingForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('bname').value;
+      const guests = document.getElementById('bguests').value;
+      const date = document.getElementById('bdate').value;
+      const time = document.getElementById('btime').value;
+      const msgEl = document.getElementById('bookingMessage');
+      msgEl.textContent = `Thanks ${name}! Your table for ${guests} on ${date} at ${time} is noted.`;
+      msgEl.style.display = 'block';
+      this.reset();
+    });
+
+    // order handling
+    document.getElementById('orderForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const meal = document.getElementById('meal').value;
+      const qty = document.getElementById('quantity').value;
+      const addr = document.getElementById('address').value;
+      const el = document.getElementById('orderMessage');
+      if(!meal){ el.textContent='Please select a meal.'; el.style.display='block'; return; }
+      el.textContent = `Order received: ${qty} x ${meal}. We'll deliver to: ${addr}`;
+      el.style.display='block';
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="Booking2.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section id="booking" class="booking-section">
+      <div class="booking-header reveal">
+        <h2>Make a Reservation</h2>
+        <p>
+          Whether you're planning a romantic dinner, a family celebration, or a
+          casual meal with friends, Taste Haven is ready to serve you. Reserve a
+          table in advance to enjoy a smooth, stress-free dining experience.
+        </p>
+      </div>
+
+      <div class="booking-info reveal">
+        <div class="info-card">
+          <h3>📅 Opening Hours</h3>
+          <ul>
+            <li>Monday – Friday: <strong>9:00 AM – 10:00 PM</strong></li>
+            <li>Saturday: <strong>10:00 AM – 11:00 PM</strong></li>
+            <li>Sunday: <strong>12:00 PM – 8:00 PM</strong></li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>🍽 Reservation Types</h3>
+          <ul>
+            <li>Dine-in table reservation</li>
+            <li>Birthday & Anniversary bookings</li>
+            <li>Corporate lunch reservations</li>
+            <li>Group seating (up to 20 guests)</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>✔ Policies</h3>
+          <ul>
+            <li>No upfront payment for reservations</li>
+            <li>Grace period: 15 minutes</li>
+            <li>Free cancellation anytime</li>
+            <li>Special requests accepted</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Booking Form -->
+      <div class="booking-container reveal">
+        <form id="bookingForm" class="booking-form">
+          <h3>Book Your Table</h3>
+
+          <div class="form-group">
+            <label>Name:</label>
+            <input type="text" required />
+          </div>
+
+          <div class="form-group">
+            <label>Email:</label>
+            <input type="email" required />
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number:</label>
+            <input type="tel" required />
+          </div>
+
+          <div class="form-group">
+            <label>Date:</label>
+            <input type="date" required />
+          </div>
+
+          <div class="form-group">
+            <label>Time:</label>
+            <input type="time" required />
+          </div>
+
+          <div class="form-group">
+            <label>Number of Guests:</label>
+            <select required>
+              <option value="">Select Guests</option>
+              <option>1–2</option>
+              <option>3–4</option>
+              <option>5–8</option>
+              <option>9–12</option>
+              <option>13–20</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label>Special Requests:</label>
+            <textarea
+              rows="4"
+              placeholder="E.g., birthday setup, high-chair, allergy notes..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn">Confirm Booking</button>
+          <p class="success-message" style="display: none">
+            🎉 Your reservation has been received!
+          </p>
+        </form>
+      </div>
+
+      <!-- FAQ Section -->
+      <div class="booking-faq reveal">
+        <h3>Frequently Asked Questions</h3>
+
+        <div class="faq">
+          <h4>Do I need to pay to secure a reservation?</h4>
+          <p>No — all reservations are free. You only pay after dining.</p>
+        </div>
+
+        <div class="faq">
+          <h4>Can I modify or cancel my reservation?</h4>
+          <p>Yes, you can modify or cancel anytime without charges.</p>
+        </div>
+
+        <div class="faq">
+          <h4>Do you accept large group bookings?</h4>
+          <p>
+            Yes! We can accommodate up to 20 guests. Just specify your group
+            size.
+          </p>
+        </div>
+
+        <div class="faq">
+          <h4>Do you offer decorations for celebrations?</h4>
+          <p>
+            Yes, we can prepare a simple birthday/anniversary setup upon
+            request.
+          </p>
+        </div>
+      </div>
+
+      <!-- Assurance Section -->
+      <div class="booking-assurance reveal">
+        <h3>Why Book With Us?</h3>
+        <p>
+          We ensure a smooth and enjoyable dining experience. Booking helps us
+          prepare your meals fresh, minimize waiting time, and offer you the
+          best service possible.
+        </p>
+
+        <div class="assurance-cards">
+          <div class="assurance-card">
+            <img src="https://i.imgur.com/DU5CqCp.png" />
+            <h4>Fast Service</h4>
+            <p>Your table & meals are prepared before you arrive.</p>
+          </div>
+
+          <div class="assurance-card">
+            <img src="https://i.imgur.com/DLjQ1Tf.png" />
+            <h4>Fresh Ingredients</h4>
+            <p>We use only fresh and locally sourced ingredients.</p>
+          </div>
+
+          <div class="assurance-card">
+            <img src="https://i.imgur.com/5ScGxlo.png" />
+            <h4>Friendly Staff</h4>
+            <p>Our team ensures a welcoming experience every time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      document
+        .getElementById("bookingForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          this.querySelector(".success-message").style.display = "block";
+          setTimeout(() => {
+            this.querySelector(".success-message").style.display = "none";
+            this.reset();
+          }, 2000);
+        });
+    </script>
+  </body>
+</html>

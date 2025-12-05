@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="Bookingstyle.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant | Booking</title>
+  </head>
+  <body>
+    <nav id="navbar">
+      <h1>THR</h1>
+      <div class="menu-toggle" id="menuToggle">
+        <span></span><span></span><span></span>
+      </div>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="first-section">
+      <div class="booking-header reveal1">
+        <h2>Make a Reservation 🍲</h2>
+        <p>
+          Whether you're planning a romantic dinner, a family celebration, or a
+          casual meal with friends, Taste Haven is ready to serve you. Reserve a
+          table in advance to enjoy a smooth, stress-free dining experience.
+        </p>
+      </div>
+
+      <div class="booking-info reveal">
+        <div class="info-card">
+          <h3>📅 Opening Hours</h3>
+          <ul>
+            <li>Monday – Friday: <strong>9:00 AM – 10:00 PM</strong></li>
+            <li>Saturday: <strong>10:00 AM – 11:00 PM</strong></li>
+            <li>Sunday: <strong>12:00 PM – 8:00 PM</strong></li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>🍽 Reservation Types</h3>
+          <ul>
+            <li>Dine-in table reservation</li>
+            <li>Birthday & Anniversary bookings</li>
+            <li>Corporate lunch reservations</li>
+            <li>Group seating (up to 20 guests)</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>✔ Policies</h3>
+          <ul>
+            <li>No upfront payment for reservations</li>
+            <li>Grace period: 15 minutes</li>
+            <li>Free cancellation anytime</li>
+            <li>Special requests accepted</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider">
+      <span></span>
+      THR <span></span>
+    </div>
+
+    <section class="booking">
+      <h2>Book a Table</h2>
+      <div class="formnimg">
+        <form id="bookingForm">
+          <input type="text" id="name" placeholder="Full Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <input type="tel" placeholder="Your Phone number" />
+
+          <input type="date" id="date" required />
+          <input type="time" id="time" required />
+
+          <div class="formguests">
+            <div class="form-group">
+              <label>Number of Guests:</label>
+              <select required>
+                <option value="">Select Guests</option>
+                <option>1–2</option>
+                <option>3–4</option>
+                <option>5–8</option>
+                <option>9–12</option>
+                <option>13–20</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label>Special Requests:</label>
+              <textarea
+                rows="4"
+                placeholder="E.g., birthday setup, high-chair, allergy notes..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn">Confirm Booking</button>
+            <p class="success-message" style="display: none">
+              🎉 Your reservation has been received!
+            </p>
+          </div>
+        </form>
+
+        <h1 class="open2">We Are Open!</h1>
+      </div>
+    </section>
+
+    <div class="section-divider">
+      <span></span>
+      THR <span></span>
+    </div>
+
+    <section>
+      <h2>Order Food</h2>
+      <form id="orderForm">
+        <select id="meal">
+          <option value="">Select Meal</option>
+          <option class="mealtype">Jollof Rice</option>
+          <option class="mealtype">Shawarma</option>
+          <option class="mealtype">Grilled Chicken</option>
+          <option class="mealtype">Fresh Salad</option>
+          <option class="mealtype">Chicken Suya</option>
+          <option class="mealtype">Fried Rice</option>
+          <option class="mealtype">Moi Moi</option>
+          <option class="mealtype">Amala & Gbegiri</option>
+          <option class="mealtype">Egusi & Pounded Yam</option>
+          <option class="mealtype">Grilled Steak</option>
+        </select>
+        <input
+          type="number"
+          id="quantity"
+          placeholder="Quantity"
+          min="1"
+          required
+        />
+        <textarea
+          id="address"
+          placeholder="Delivery Address"
+          rows="3"
+          required
+        ></textarea>
+        <button type="submit">Place Order</button>
+      </form>
+      <div
+        id="orderMessage"
+        style="
+          margin-top: 12px;
+          display: none;
+          padding: 10px;
+          border-radius: 8px;
+          background: #fff4e6;
+          color: #7a3b00;
+        "
+      ></div>
+    </section>
+
+    <!-- WhatsApp floating button -->
+    <a
+      href="https://wa.me/2349136142350?text=Hello%20SkyBite!%20I%20want%20to%20book/order"
+      target="_blank"
+      id="whatsapp-book"
+      style="
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        background: #25d366;
+        color: white;
+        padding: 12px 14px;
+        border-radius: 50px;
+        text-decoration: none;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+      "
+      >💬</a
+    >
+
+        <footer>© 2025 SkyBite Restaurant. All Rights Reserved.</footer>
+
+    <script>
+      // Mobile nav toggle for booking.html
+      document
+        .getElementById("toggleBook")
+        .addEventListener("click", function () {
+          const nav = document.getElementById("navBook");
+          nav.classList.toggle("open");
+        });
+
+      // Booking form handling (client-only)
+      document
+        .getElementById("bookingForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const name = document.getElementById("name").value;
+          const guests = document.getElementById("guests").value;
+          const date = document.getElementById("date").value;
+          const time = document.getElementById("time").value;
+          const msg = `Thanks ${name}! Your table for ${guests} on ${date} at ${time} is noted.`;
+          const el = document.getElementById("bookingMessage");
+          el.textContent = msg;
+          el.style.display = "block";
+          this.reset();
+        });
+
+      // Order form handling (client-only)
+      document
+        .getElementById("orderForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const meal = document.getElementById("meal").value;
+          const qty = document.getElementById("quantity").value;
+          const addr = document.getElementById("address").value;
+          const el = document.getElementById("orderMessage");
+          if (!meal) {
+            el.textContent = "Please select a meal.";
+            el.style.display = "block";
+            return;
+          }
+          el.textContent = `Order received: ${qty} x ${meal}. We'll deliver to: ${addr}`;
+          el.style.display = "block";
+          this.reset();
+        });
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

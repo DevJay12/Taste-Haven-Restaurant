@@ -1,0 +1,697 @@
+.booking-section {
+  padding: 80px 5%;
+  background: #fff8f6;
+}
+
+.first-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+.booking-header {
+  text-align: center;
+  width: auto;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  flex-wrap: wrap;
+}
+
+.booking-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #e63946;
+  background-color: #a09a9a6f;
+  padding: 50px 50px;
+  border-radius: 0 0 100px 100px;
+}
+
+.booking-header p {
+  font-size: 18px;
+}
+
+/* Info Cards */
+.booking-info {
+  background: linear-gradient(rgba(255, 119, 0, 0.376), rgba(0, 0, 0, 0.444)),
+    url(Images/rest_snaps/Design.jpeg);
+  display: flex;
+  background-position: center;
+  background-size: cover;
+  justify-content: center;
+  gap: 100px;
+  align-items: center;
+  padding: 90px 0;
+  margin: 50px 0;
+  flex-wrap: wrap;
+  width: 1300px;
+}
+
+.info-card {
+  background: #ffffffc4;
+  padding-left: -40px;
+  padding: 80px 30px;
+  width: 450px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.508);
+  transition: 0.3s;
+}
+
+.info-card ul {
+  padding: 0 50px;
+  font-size: 19px;
+}
+
+.info-card h3 {
+  font-size: 20px;
+}
+
+.info-card:hover {
+  transform: translateY(-7px);
+}
+
+/* Booking Form */
+.booking-container {
+  max-width: 650px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.formguests {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-form h3 {
+  margin-bottom: 20px;
+  color: #e63946;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+Label {
+  color: white;
+  font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.full {
+  grid-column: span 2;
+}
+
+/* FAQ */
+.booking-faq {
+  margin-top: 60px;
+}
+
+.faq h4 {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Assurance Section */
+.booking-assurance {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.assurance-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.assurance-card {
+  width: 230px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.assurance-card:hover {
+  transform: translateY(-6px);
+}
+
+.assurance-card img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fffbf5;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+nav.scrolled {
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+nav h1 {
+  color: #ff6f3c;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+}
+nav ul li a {
+  transition: 0.3s;
+  font-size: 16px;
+  color: #333;
+}
+nav ul li a:hover {
+  color: #ff6f3c;
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+}
+.menu-toggle span {
+  width: 28px;
+  height: 3px;
+  background: #333;
+  border-radius: 6px;
+}
+
+.booking {
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.booking h2 {
+  font-size: 37px;
+}
+
+section {
+  padding: 30px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formnimg {
+  display: flex;
+  flex-direction: row;
+  gap: 1px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.formnimg img {
+  width: 390px;
+  border-radius: 0 70px 0 0;
+}
+
+#bookingForm {
+  background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+    url(Images/Shawarma.jpeg);
+  padding: 57px 30px;
+  background-position: center;
+  background-size: cover;
+  border-radius: 0 0 0 80px;
+}
+
+input,
+textarea,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 400px;
+}
+button {
+  padding: 12px;
+  background: #ff6f3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.open2 {
+  background: linear-gradient(rgba(0, 0, 0, 0.653), rgba(107, 70, 1, 0.419)),
+    url(Images/rest_snaps/Back.jpeg);
+  height: 586px;
+  width: 350px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 60px;
+  text-align: center;
+  align-items: center;
+  border-radius: 0 70px 0 0;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+  opacity: 0.8;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  color: #555;
+}
+.mobile-toggle {
+  display: none;
+}
+
+.section-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 60px 0;
+  gap: 15px;
+}
+
+.section-divider span {
+  display: block;
+  width: 120px;
+  height: 3px;
+  background: #e63946;
+  border-radius: 5px;
+  animation: expand 2s infinite alternate ease-in-out;
+}
+
+.section-divider img {
+  width: 40px;
+  opacity: 0.8;
+  animation: pulse 2s infinite alternate ease-in-out;
+}
+
+.mealtype{
+  color: #ff6f3c;
+  background-color: black;
+}
+
+@keyframes expand {
+  from {
+    width: 80px;
+  }
+  to {
+    width: 140px;
+  }
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  to {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 1350px) {
+  .booking-info {
+    width: 1200px;
+  }
+}
+
+@media (max-width: 1250px) {
+  .booking-info {
+    width: 1100px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .booking-info {
+    width: 1000px;
+    gap: 80px;
+  }
+
+  .info-card {
+    width: 400px;
+    gap: 20px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .booking-info {
+    width: 900px;
+  }
+}
+
+@media (max-width: 950px) {
+  .booking-info {
+    width: 800px;
+  }
+}
+
+@media (max-width: 905px) {
+  .open2 {
+    margin-top: 50px;
+    border-radius: 0 0 30px 30px;
+    width: 600px;
+  }
+  #bookingForm {
+    background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+      url(Images/Shawarma.jpeg);
+    padding: 57px 30px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 0 0 80px 80px;
+    width: 600px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 900px) {
+  nav ul {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    flex-direction: column;
+    background: #fff;
+    width: 250px;
+    height: 100vh;
+    padding: 40px 30px;
+    transition: 0.4s;
+    border-left: 1px solid rgba(0, 0, 0, 0.1);
+  }
+  nav ul.open {
+    right: 0;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+@media (max-width: 850px) {
+  .booking-info {
+    width: 700px;
+  }
+}
+
+@media (max-width: 800px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    right: 10px;
+    top: 60px;
+    background: #fff;
+    color: #111;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  }
+  .mobile-toggle {
+    display: block;
+  }
+}
+
+@media (max-width: 750px) {
+  .booking-info {
+    width: 600px;
+  }
+}
+
+@media (max-width: 650px) {
+  .booking-info {
+    width: 500px;
+  }
+  .open2 {
+    margin-top: 50px;
+    border-radius: 0 0 30px 30px;
+    width: 550px;
+  }
+  #bookingForm {
+    background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+      url(Images/Shawarma.jpeg);
+    padding: 57px 30px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 0 0 80px 80px;
+    width: 550px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 570px) {
+  .open2 {
+    margin-top: 50px;
+    border-radius: 0 0 30px 30px;
+    width: 520px;
+  }
+  #bookingForm {
+    background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+      url(Images/Shawarma.jpeg);
+    padding: 57px 30px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 0 0 80px 80px;
+    width: 520px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 589px) {
+  .booking-header h2 {
+    padding: 25px 40px;
+  }
+}
+
+@media (max-width: 550px) {
+  .booking-info {
+    width: 400px;
+  }
+  .info-card {
+    width: 300px;
+    gap: 20px;
+    height: 300px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 535px) {
+  .open2 {
+    margin-top: 50px;
+    border-radius: 0 0 30px 30px;
+    width: 480px;
+  }
+  #bookingForm {
+    background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+      url(Images/Shawarma.jpeg);
+    padding: 57px 30px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 0 0 80px 80px;
+    width: 480px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 495px) {
+  .open2 {
+    margin-top: 50px;
+    border-radius: 0 0 30px 30px;
+    width: 460px;
+  }
+  #bookingForm {
+    background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+      url(Images/Shawarma.jpeg);
+    padding: 57px 30px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 0 0 80px 80px;
+    width: 460px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  input,
+  textarea,
+  select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 320px;
+  }
+}
+
+@media (max-width: 475px) {
+  .open2 {
+    margin-top: 50px;
+    border-radius: 0 0 30px 30px;
+    width: 440px;
+  }
+  #bookingForm {
+    background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+      url(Images/Shawarma.jpeg);
+    padding: 57px 30px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 0 0 80px 80px;
+    width: 440px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 453px) {
+  .open2 {
+    margin-top: 50px;
+    border-radius: 0 0 30px 30px;
+    width: 400px;
+  }
+  #bookingForm {
+    background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+      url(Images/Shawarma.jpeg);
+    padding: 57px 30px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 0 0 80px 80px;
+    width: 400px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 450px) {
+  .booking-info {
+    width: 380px;
+  }
+}
+
+@media (max-width: 413px) {
+  .open2 {
+    margin-top: 50px;
+    border-radius: 0 0 30px 30px;
+    width: 350px;
+  }
+  #bookingForm {
+    background: linear-gradient(rgba(66, 32, 0, 0.774), rgba(10, 0, 0, 0.645)),
+      url(Images/Shawarma.jpeg);
+    padding: 57px 30px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 0 0 80px 80px;
+    width: 380px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .booking-info {
+    width: 350px;
+  }
+  #bookingForm {
+    width: 350px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 365px) {
+  .booking-info {
+    width: 320px;
+  }
+  #bookingForm {
+    width: 320px;
+    align-items: center;
+  }
+  .open2 {
+    width: 310px;
+    height: 200px;
+  }
+
+  input,
+  textarea,
+  select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 300px;
+  }
+}
+
+@media (max-width: 335px) {
+  .booking-info {
+    width: 300px;
+  }
+  #bookingForm {
+    width: 300px;
+    align-items: center;
+  }
+  .open2 {
+    width: 300px;
+    height: 200px;
+  }
+
+  input,
+  textarea,
+  select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 290px;
+  }
+
+  .info-card {
+    width: 270px;
+    gap: 20px;
+    height: 300px;
+  }
+}
